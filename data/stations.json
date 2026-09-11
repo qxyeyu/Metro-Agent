@@ -1,0 +1,6 @@
+[
+  {"station_name":"杭州东站","alias":"火车东站","lines":["1号线","4号线","6号线","19号线"],"exits":["A1","A2","B1","B2","C1","D1"],"accessibility":"设有无障碍电梯（以现场指引为准）","services":["卫生间","客服中心","自助售票机","行李寄存（以现场为准）"],"data_notice":"static demo data"},
+  {"station_name":"武林广场站","lines":["1号线"],"exits":["A","B","C","D"],"accessibility":"设有无障碍设施（以现场指引为准）","services":["客服中心","卫生间","自助售票机"],"data_notice":"static demo data"},
+  {"station_name":"凤起路站","lines":["1号线","2号线"],"exits":["A","B","C1","C2","D"],"accessibility":"设有无障碍设施（以现场指引为准）","services":["客服中心","卫生间","自助售票机"],"data_notice":"static demo data"},
+  {"station_name":"龙翔桥站","lines":["1号线"],"exits":["A","B","C","D"],"accessibility":"设有无障碍设施（以现场指引为准）","services":["客服中心","卫生间","自助售票机"],"data_notice":"static demo data"}
+]

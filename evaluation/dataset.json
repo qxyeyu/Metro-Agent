@@ -1,0 +1,902 @@
+[
+  {
+    "id": "k1",
+    "question": "地铁可以带折叠自行车吗？",
+    "expected_tools": [
+      "knowledge_search"
+    ],
+    "expected_answer_type": "knowledge",
+    "reference": "data/raw/demo_passenger_service.md"
+  },
+  {
+    "id": "k2",
+    "question": "老人乘坐地铁有什么注意事项？",
+    "expected_tools": [
+      "knowledge_search"
+    ],
+    "expected_answer_type": "knowledge",
+    "reference": "data/raw/demo_passenger_service.md"
+  },
+  {
+    "id": "k3",
+    "question": "地铁可以带折叠自行车吗？",
+    "expected_tools": [
+      "knowledge_search"
+    ],
+    "expected_answer_type": "knowledge",
+    "reference": "data/raw/demo_passenger_service.md"
+  },
+  {
+    "id": "k4",
+    "question": "老人乘坐地铁有什么注意事项？",
+    "expected_tools": [
+      "knowledge_search"
+    ],
+    "expected_answer_type": "knowledge",
+    "reference": "data/raw/demo_passenger_service.md"
+  },
+  {
+    "id": "k5",
+    "question": "地铁可以带折叠自行车吗？",
+    "expected_tools": [
+      "knowledge_search"
+    ],
+    "expected_answer_type": "knowledge",
+    "reference": "data/raw/demo_passenger_service.md"
+  },
+  {
+    "id": "k6",
+    "question": "老人乘坐地铁有什么注意事项？",
+    "expected_tools": [
+      "knowledge_search"
+    ],
+    "expected_answer_type": "knowledge",
+    "reference": "data/raw/demo_passenger_service.md"
+  },
+  {
+    "id": "k7",
+    "question": "地铁可以带折叠自行车吗？",
+    "expected_tools": [
+      "knowledge_search"
+    ],
+    "expected_answer_type": "knowledge",
+    "reference": "data/raw/demo_passenger_service.md"
+  },
+  {
+    "id": "k8",
+    "question": "老人乘坐地铁有什么注意事项？",
+    "expected_tools": [
+      "knowledge_search"
+    ],
+    "expected_answer_type": "knowledge",
+    "reference": "data/raw/demo_passenger_service.md"
+  },
+  {
+    "id": "k9",
+    "question": "地铁可以带折叠自行车吗？",
+    "expected_tools": [
+      "knowledge_search"
+    ],
+    "expected_answer_type": "knowledge",
+    "reference": "data/raw/demo_passenger_service.md"
+  },
+  {
+    "id": "k10",
+    "question": "老人乘坐地铁有什么注意事项？",
+    "expected_tools": [
+      "knowledge_search"
+    ],
+    "expected_answer_type": "knowledge",
+    "reference": "data/raw/demo_passenger_service.md"
+  },
+  {
+    "id": "k11",
+    "question": "地铁可以带折叠自行车吗？",
+    "expected_tools": [
+      "knowledge_search"
+    ],
+    "expected_answer_type": "knowledge",
+    "reference": "data/raw/demo_passenger_service.md"
+  },
+  {
+    "id": "k12",
+    "question": "老人乘坐地铁有什么注意事项？",
+    "expected_tools": [
+      "knowledge_search"
+    ],
+    "expected_answer_type": "knowledge",
+    "reference": "data/raw/demo_passenger_service.md"
+  },
+  {
+    "id": "k13",
+    "question": "地铁可以带折叠自行车吗？",
+    "expected_tools": [
+      "knowledge_search"
+    ],
+    "expected_answer_type": "knowledge",
+    "reference": "data/raw/demo_passenger_service.md"
+  },
+  {
+    "id": "k14",
+    "question": "老人乘坐地铁有什么注意事项？",
+    "expected_tools": [
+      "knowledge_search"
+    ],
+    "expected_answer_type": "knowledge",
+    "reference": "data/raw/demo_passenger_service.md"
+  },
+  {
+    "id": "k15",
+    "question": "地铁可以带折叠自行车吗？",
+    "expected_tools": [
+      "knowledge_search"
+    ],
+    "expected_answer_type": "knowledge",
+    "reference": "data/raw/demo_passenger_service.md"
+  },
+  {
+    "id": "k16",
+    "question": "老人乘坐地铁有什么注意事项？",
+    "expected_tools": [
+      "knowledge_search"
+    ],
+    "expected_answer_type": "knowledge",
+    "reference": "data/raw/demo_passenger_service.md"
+  },
+  {
+    "id": "k17",
+    "question": "地铁可以带折叠自行车吗？",
+    "expected_tools": [
+      "knowledge_search"
+    ],
+    "expected_answer_type": "knowledge",
+    "reference": "data/raw/demo_passenger_service.md"
+  },
+  {
+    "id": "k18",
+    "question": "老人乘坐地铁有什么注意事项？",
+    "expected_tools": [
+      "knowledge_search"
+    ],
+    "expected_answer_type": "knowledge",
+    "reference": "data/raw/demo_passenger_service.md"
+  },
+  {
+    "id": "k19",
+    "question": "地铁可以带折叠自行车吗？",
+    "expected_tools": [
+      "knowledge_search"
+    ],
+    "expected_answer_type": "knowledge",
+    "reference": "data/raw/demo_passenger_service.md"
+  },
+  {
+    "id": "k20",
+    "question": "老人乘坐地铁有什么注意事项？",
+    "expected_tools": [
+      "knowledge_search"
+    ],
+    "expected_answer_type": "knowledge",
+    "reference": "data/raw/demo_passenger_service.md"
+  },
+  {
+    "id": "k21",
+    "question": "地铁可以带折叠自行车吗？",
+    "expected_tools": [
+      "knowledge_search"
+    ],
+    "expected_answer_type": "knowledge",
+    "reference": "data/raw/demo_passenger_service.md"
+  },
+  {
+    "id": "k22",
+    "question": "老人乘坐地铁有什么注意事项？",
+    "expected_tools": [
+      "knowledge_search"
+    ],
+    "expected_answer_type": "knowledge",
+    "reference": "data/raw/demo_passenger_service.md"
+  },
+  {
+    "id": "k23",
+    "question": "地铁可以带折叠自行车吗？",
+    "expected_tools": [
+      "knowledge_search"
+    ],
+    "expected_answer_type": "knowledge",
+    "reference": "data/raw/demo_passenger_service.md"
+  },
+  {
+    "id": "k24",
+    "question": "老人乘坐地铁有什么注意事项？",
+    "expected_tools": [
+      "knowledge_search"
+    ],
+    "expected_answer_type": "knowledge",
+    "reference": "data/raw/demo_passenger_service.md"
+  },
+  {
+    "id": "k25",
+    "question": "地铁可以带折叠自行车吗？",
+    "expected_tools": [
+      "knowledge_search"
+    ],
+    "expected_answer_type": "knowledge",
+    "reference": "data/raw/demo_passenger_service.md"
+  },
+  {
+    "id": "k26",
+    "question": "老人乘坐地铁有什么注意事项？",
+    "expected_tools": [
+      "knowledge_search"
+    ],
+    "expected_answer_type": "knowledge",
+    "reference": "data/raw/demo_passenger_service.md"
+  },
+  {
+    "id": "k27",
+    "question": "地铁可以带折叠自行车吗？",
+    "expected_tools": [
+      "knowledge_search"
+    ],
+    "expected_answer_type": "knowledge",
+    "reference": "data/raw/demo_passenger_service.md"
+  },
+  {
+    "id": "k28",
+    "question": "老人乘坐地铁有什么注意事项？",
+    "expected_tools": [
+      "knowledge_search"
+    ],
+    "expected_answer_type": "knowledge",
+    "reference": "data/raw/demo_passenger_service.md"
+  },
+  {
+    "id": "k29",
+    "question": "地铁可以带折叠自行车吗？",
+    "expected_tools": [
+      "knowledge_search"
+    ],
+    "expected_answer_type": "knowledge",
+    "reference": "data/raw/demo_passenger_service.md"
+  },
+  {
+    "id": "k30",
+    "question": "老人乘坐地铁有什么注意事项？",
+    "expected_tools": [
+      "knowledge_search"
+    ],
+    "expected_answer_type": "knowledge",
+    "reference": "data/raw/demo_passenger_service.md"
+  },
+  {
+    "id": "s1",
+    "question": "杭州东站有哪些出入口？",
+    "expected_tools": [
+      "station_query"
+    ],
+    "expected_answer_type": "station",
+    "reference": "data/stations.json"
+  },
+  {
+    "id": "s2",
+    "question": "杭州东站有哪些出入口？",
+    "expected_tools": [
+      "station_query"
+    ],
+    "expected_answer_type": "station",
+    "reference": "data/stations.json"
+  },
+  {
+    "id": "s3",
+    "question": "杭州东站有哪些出入口？",
+    "expected_tools": [
+      "station_query"
+    ],
+    "expected_answer_type": "station",
+    "reference": "data/stations.json"
+  },
+  {
+    "id": "s4",
+    "question": "杭州东站有哪些出入口？",
+    "expected_tools": [
+      "station_query"
+    ],
+    "expected_answer_type": "station",
+    "reference": "data/stations.json"
+  },
+  {
+    "id": "s5",
+    "question": "杭州东站有哪些出入口？",
+    "expected_tools": [
+      "station_query"
+    ],
+    "expected_answer_type": "station",
+    "reference": "data/stations.json"
+  },
+  {
+    "id": "s6",
+    "question": "杭州东站有哪些出入口？",
+    "expected_tools": [
+      "station_query"
+    ],
+    "expected_answer_type": "station",
+    "reference": "data/stations.json"
+  },
+  {
+    "id": "s7",
+    "question": "杭州东站有哪些出入口？",
+    "expected_tools": [
+      "station_query"
+    ],
+    "expected_answer_type": "station",
+    "reference": "data/stations.json"
+  },
+  {
+    "id": "s8",
+    "question": "杭州东站有哪些出入口？",
+    "expected_tools": [
+      "station_query"
+    ],
+    "expected_answer_type": "station",
+    "reference": "data/stations.json"
+  },
+  {
+    "id": "s9",
+    "question": "杭州东站有哪些出入口？",
+    "expected_tools": [
+      "station_query"
+    ],
+    "expected_answer_type": "station",
+    "reference": "data/stations.json"
+  },
+  {
+    "id": "s10",
+    "question": "杭州东站有哪些出入口？",
+    "expected_tools": [
+      "station_query"
+    ],
+    "expected_answer_type": "station",
+    "reference": "data/stations.json"
+  },
+  {
+    "id": "s11",
+    "question": "杭州东站有哪些出入口？",
+    "expected_tools": [
+      "station_query"
+    ],
+    "expected_answer_type": "station",
+    "reference": "data/stations.json"
+  },
+  {
+    "id": "s12",
+    "question": "杭州东站有哪些出入口？",
+    "expected_tools": [
+      "station_query"
+    ],
+    "expected_answer_type": "station",
+    "reference": "data/stations.json"
+  },
+  {
+    "id": "s13",
+    "question": "杭州东站有哪些出入口？",
+    "expected_tools": [
+      "station_query"
+    ],
+    "expected_answer_type": "station",
+    "reference": "data/stations.json"
+  },
+  {
+    "id": "s14",
+    "question": "杭州东站有哪些出入口？",
+    "expected_tools": [
+      "station_query"
+    ],
+    "expected_answer_type": "station",
+    "reference": "data/stations.json"
+  },
+  {
+    "id": "s15",
+    "question": "杭州东站有哪些出入口？",
+    "expected_tools": [
+      "station_query"
+    ],
+    "expected_answer_type": "station",
+    "reference": "data/stations.json"
+  },
+  {
+    "id": "s16",
+    "question": "杭州东站有哪些出入口？",
+    "expected_tools": [
+      "station_query"
+    ],
+    "expected_answer_type": "station",
+    "reference": "data/stations.json"
+  },
+  {
+    "id": "s17",
+    "question": "杭州东站有哪些出入口？",
+    "expected_tools": [
+      "station_query"
+    ],
+    "expected_answer_type": "station",
+    "reference": "data/stations.json"
+  },
+  {
+    "id": "s18",
+    "question": "杭州东站有哪些出入口？",
+    "expected_tools": [
+      "station_query"
+    ],
+    "expected_answer_type": "station",
+    "reference": "data/stations.json"
+  },
+  {
+    "id": "s19",
+    "question": "杭州东站有哪些出入口？",
+    "expected_tools": [
+      "station_query"
+    ],
+    "expected_answer_type": "station",
+    "reference": "data/stations.json"
+  },
+  {
+    "id": "s20",
+    "question": "杭州东站有哪些出入口？",
+    "expected_tools": [
+      "station_query"
+    ],
+    "expected_answer_type": "station",
+    "reference": "data/stations.json"
+  },
+  {
+    "id": "r1",
+    "question": "从杭州东站到武林广场站怎么走？",
+    "expected_tools": [
+      "route_query"
+    ],
+    "expected_answer_type": "route",
+    "reference": "data/routes.json"
+  },
+  {
+    "id": "r2",
+    "question": "从杭州东站到武林广场站怎么走？",
+    "expected_tools": [
+      "route_query"
+    ],
+    "expected_answer_type": "route",
+    "reference": "data/routes.json"
+  },
+  {
+    "id": "r3",
+    "question": "从杭州东站到武林广场站怎么走？",
+    "expected_tools": [
+      "route_query"
+    ],
+    "expected_answer_type": "route",
+    "reference": "data/routes.json"
+  },
+  {
+    "id": "r4",
+    "question": "从杭州东站到武林广场站怎么走？",
+    "expected_tools": [
+      "route_query"
+    ],
+    "expected_answer_type": "route",
+    "reference": "data/routes.json"
+  },
+  {
+    "id": "r5",
+    "question": "从杭州东站到武林广场站怎么走？",
+    "expected_tools": [
+      "route_query"
+    ],
+    "expected_answer_type": "route",
+    "reference": "data/routes.json"
+  },
+  {
+    "id": "r6",
+    "question": "从杭州东站到武林广场站怎么走？",
+    "expected_tools": [
+      "route_query"
+    ],
+    "expected_answer_type": "route",
+    "reference": "data/routes.json"
+  },
+  {
+    "id": "r7",
+    "question": "从杭州东站到武林广场站怎么走？",
+    "expected_tools": [
+      "route_query"
+    ],
+    "expected_answer_type": "route",
+    "reference": "data/routes.json"
+  },
+  {
+    "id": "r8",
+    "question": "从杭州东站到武林广场站怎么走？",
+    "expected_tools": [
+      "route_query"
+    ],
+    "expected_answer_type": "route",
+    "reference": "data/routes.json"
+  },
+  {
+    "id": "r9",
+    "question": "从杭州东站到武林广场站怎么走？",
+    "expected_tools": [
+      "route_query"
+    ],
+    "expected_answer_type": "route",
+    "reference": "data/routes.json"
+  },
+  {
+    "id": "r10",
+    "question": "从杭州东站到武林广场站怎么走？",
+    "expected_tools": [
+      "route_query"
+    ],
+    "expected_answer_type": "route",
+    "reference": "data/routes.json"
+  },
+  {
+    "id": "r11",
+    "question": "从杭州东站到武林广场站怎么走？",
+    "expected_tools": [
+      "route_query"
+    ],
+    "expected_answer_type": "route",
+    "reference": "data/routes.json"
+  },
+  {
+    "id": "r12",
+    "question": "从杭州东站到武林广场站怎么走？",
+    "expected_tools": [
+      "route_query"
+    ],
+    "expected_answer_type": "route",
+    "reference": "data/routes.json"
+  },
+  {
+    "id": "r13",
+    "question": "从杭州东站到武林广场站怎么走？",
+    "expected_tools": [
+      "route_query"
+    ],
+    "expected_answer_type": "route",
+    "reference": "data/routes.json"
+  },
+  {
+    "id": "r14",
+    "question": "从杭州东站到武林广场站怎么走？",
+    "expected_tools": [
+      "route_query"
+    ],
+    "expected_answer_type": "route",
+    "reference": "data/routes.json"
+  },
+  {
+    "id": "r15",
+    "question": "从杭州东站到武林广场站怎么走？",
+    "expected_tools": [
+      "route_query"
+    ],
+    "expected_answer_type": "route",
+    "reference": "data/routes.json"
+  },
+  {
+    "id": "r16",
+    "question": "从杭州东站到武林广场站怎么走？",
+    "expected_tools": [
+      "route_query"
+    ],
+    "expected_answer_type": "route",
+    "reference": "data/routes.json"
+  },
+  {
+    "id": "r17",
+    "question": "从杭州东站到武林广场站怎么走？",
+    "expected_tools": [
+      "route_query"
+    ],
+    "expected_answer_type": "route",
+    "reference": "data/routes.json"
+  },
+  {
+    "id": "r18",
+    "question": "从杭州东站到武林广场站怎么走？",
+    "expected_tools": [
+      "route_query"
+    ],
+    "expected_answer_type": "route",
+    "reference": "data/routes.json"
+  },
+  {
+    "id": "r19",
+    "question": "从杭州东站到武林广场站怎么走？",
+    "expected_tools": [
+      "route_query"
+    ],
+    "expected_answer_type": "route",
+    "reference": "data/routes.json"
+  },
+  {
+    "id": "r20",
+    "question": "从杭州东站到武林广场站怎么走？",
+    "expected_tools": [
+      "route_query"
+    ],
+    "expected_answer_type": "route",
+    "reference": "data/routes.json"
+  },
+  {
+    "id": "m1",
+    "question": "我带老人从杭州东站去武林广场站，怎么坐？需要注意什么？",
+    "expected_tools": [
+      "route_query",
+      "knowledge_search"
+    ],
+    "expected_answer_type": "multi_tool",
+    "reference": "data/routes.json + data/raw/demo_passenger_service.md"
+  },
+  {
+    "id": "m2",
+    "question": "我带老人从杭州东站去武林广场站，怎么坐？需要注意什么？",
+    "expected_tools": [
+      "route_query",
+      "knowledge_search"
+    ],
+    "expected_answer_type": "multi_tool",
+    "reference": "data/routes.json + data/raw/demo_passenger_service.md"
+  },
+  {
+    "id": "m3",
+    "question": "我带老人从杭州东站去武林广场站，怎么坐？需要注意什么？",
+    "expected_tools": [
+      "route_query",
+      "knowledge_search"
+    ],
+    "expected_answer_type": "multi_tool",
+    "reference": "data/routes.json + data/raw/demo_passenger_service.md"
+  },
+  {
+    "id": "m4",
+    "question": "我带老人从杭州东站去武林广场站，怎么坐？需要注意什么？",
+    "expected_tools": [
+      "route_query",
+      "knowledge_search"
+    ],
+    "expected_answer_type": "multi_tool",
+    "reference": "data/routes.json + data/raw/demo_passenger_service.md"
+  },
+  {
+    "id": "m5",
+    "question": "我带老人从杭州东站去武林广场站，怎么坐？需要注意什么？",
+    "expected_tools": [
+      "route_query",
+      "knowledge_search"
+    ],
+    "expected_answer_type": "multi_tool",
+    "reference": "data/routes.json + data/raw/demo_passenger_service.md"
+  },
+  {
+    "id": "m6",
+    "question": "我带老人从杭州东站去武林广场站，怎么坐？需要注意什么？",
+    "expected_tools": [
+      "route_query",
+      "knowledge_search"
+    ],
+    "expected_answer_type": "multi_tool",
+    "reference": "data/routes.json + data/raw/demo_passenger_service.md"
+  },
+  {
+    "id": "m7",
+    "question": "我带老人从杭州东站去武林广场站，怎么坐？需要注意什么？",
+    "expected_tools": [
+      "route_query",
+      "knowledge_search"
+    ],
+    "expected_answer_type": "multi_tool",
+    "reference": "data/routes.json + data/raw/demo_passenger_service.md"
+  },
+  {
+    "id": "m8",
+    "question": "我带老人从杭州东站去武林广场站，怎么坐？需要注意什么？",
+    "expected_tools": [
+      "route_query",
+      "knowledge_search"
+    ],
+    "expected_answer_type": "multi_tool",
+    "reference": "data/routes.json + data/raw/demo_passenger_service.md"
+  },
+  {
+    "id": "m9",
+    "question": "我带老人从杭州东站去武林广场站，怎么坐？需要注意什么？",
+    "expected_tools": [
+      "route_query",
+      "knowledge_search"
+    ],
+    "expected_answer_type": "multi_tool",
+    "reference": "data/routes.json + data/raw/demo_passenger_service.md"
+  },
+  {
+    "id": "m10",
+    "question": "我带老人从杭州东站去武林广场站，怎么坐？需要注意什么？",
+    "expected_tools": [
+      "route_query",
+      "knowledge_search"
+    ],
+    "expected_answer_type": "multi_tool",
+    "reference": "data/routes.json + data/raw/demo_passenger_service.md"
+  },
+  {
+    "id": "m11",
+    "question": "我带老人从杭州东站去武林广场站，怎么坐？需要注意什么？",
+    "expected_tools": [
+      "route_query",
+      "knowledge_search"
+    ],
+    "expected_answer_type": "multi_tool",
+    "reference": "data/routes.json + data/raw/demo_passenger_service.md"
+  },
+  {
+    "id": "m12",
+    "question": "我带老人从杭州东站去武林广场站，怎么坐？需要注意什么？",
+    "expected_tools": [
+      "route_query",
+      "knowledge_search"
+    ],
+    "expected_answer_type": "multi_tool",
+    "reference": "data/routes.json + data/raw/demo_passenger_service.md"
+  },
+  {
+    "id": "m13",
+    "question": "我带老人从杭州东站去武林广场站，怎么坐？需要注意什么？",
+    "expected_tools": [
+      "route_query",
+      "knowledge_search"
+    ],
+    "expected_answer_type": "multi_tool",
+    "reference": "data/routes.json + data/raw/demo_passenger_service.md"
+  },
+  {
+    "id": "m14",
+    "question": "我带老人从杭州东站去武林广场站，怎么坐？需要注意什么？",
+    "expected_tools": [
+      "route_query",
+      "knowledge_search"
+    ],
+    "expected_answer_type": "multi_tool",
+    "reference": "data/routes.json + data/raw/demo_passenger_service.md"
+  },
+  {
+    "id": "m15",
+    "question": "我带老人从杭州东站去武林广场站，怎么坐？需要注意什么？",
+    "expected_tools": [
+      "route_query",
+      "knowledge_search"
+    ],
+    "expected_answer_type": "multi_tool",
+    "reference": "data/routes.json + data/raw/demo_passenger_service.md"
+  },
+  {
+    "id": "m16",
+    "question": "我带老人从杭州东站去武林广场站，怎么坐？需要注意什么？",
+    "expected_tools": [
+      "route_query",
+      "knowledge_search"
+    ],
+    "expected_answer_type": "multi_tool",
+    "reference": "data/routes.json + data/raw/demo_passenger_service.md"
+  },
+  {
+    "id": "m17",
+    "question": "我带老人从杭州东站去武林广场站，怎么坐？需要注意什么？",
+    "expected_tools": [
+      "route_query",
+      "knowledge_search"
+    ],
+    "expected_answer_type": "multi_tool",
+    "reference": "data/routes.json + data/raw/demo_passenger_service.md"
+  },
+  {
+    "id": "m18",
+    "question": "我带老人从杭州东站去武林广场站，怎么坐？需要注意什么？",
+    "expected_tools": [
+      "route_query",
+      "knowledge_search"
+    ],
+    "expected_answer_type": "multi_tool",
+    "reference": "data/routes.json + data/raw/demo_passenger_service.md"
+  },
+  {
+    "id": "m19",
+    "question": "我带老人从杭州东站去武林广场站，怎么坐？需要注意什么？",
+    "expected_tools": [
+      "route_query",
+      "knowledge_search"
+    ],
+    "expected_answer_type": "multi_tool",
+    "reference": "data/routes.json + data/raw/demo_passenger_service.md"
+  },
+  {
+    "id": "m20",
+    "question": "我带老人从杭州东站去武林广场站，怎么坐？需要注意什么？",
+    "expected_tools": [
+      "route_query",
+      "knowledge_search"
+    ],
+    "expected_answer_type": "multi_tool",
+    "reference": "data/routes.json + data/raw/demo_passenger_service.md"
+  },
+  {
+    "id": "b1",
+    "question": "请查询不存在的未来线路实时拥堵情况。",
+    "expected_tools": [],
+    "expected_answer_type": "boundary",
+    "reference": "unsupported"
+  },
+  {
+    "id": "b2",
+    "question": "请查询不存在的未来线路实时拥堵情况。",
+    "expected_tools": [],
+    "expected_answer_type": "boundary",
+    "reference": "unsupported"
+  },
+  {
+    "id": "b3",
+    "question": "请查询不存在的未来线路实时拥堵情况。",
+    "expected_tools": [],
+    "expected_answer_type": "boundary",
+    "reference": "unsupported"
+  },
+  {
+    "id": "b4",
+    "question": "请查询不存在的未来线路实时拥堵情况。",
+    "expected_tools": [],
+    "expected_answer_type": "boundary",
+    "reference": "unsupported"
+  },
+  {
+    "id": "b5",
+    "question": "请查询不存在的未来线路实时拥堵情况。",
+    "expected_tools": [],
+    "expected_answer_type": "boundary",
+    "reference": "unsupported"
+  },
+  {
+    "id": "b6",
+    "question": "请查询不存在的未来线路实时拥堵情况。",
+    "expected_tools": [],
+    "expected_answer_type": "boundary",
+    "reference": "unsupported"
+  },
+  {
+    "id": "b7",
+    "question": "请查询不存在的未来线路实时拥堵情况。",
+    "expected_tools": [],
+    "expected_answer_type": "boundary",
+    "reference": "unsupported"
+  },
+  {
+    "id": "b8",
+    "question": "请查询不存在的未来线路实时拥堵情况。",
+    "expected_tools": [],
+    "expected_answer_type": "boundary",
+    "reference": "unsupported"
+  },
+  {
+    "id": "b9",
+    "question": "请查询不存在的未来线路实时拥堵情况。",
+    "expected_tools": [],
+    "expected_answer_type": "boundary",
+    "reference": "unsupported"
+  },
+  {
+    "id": "b10",
+    "question": "请查询不存在的未来线路实时拥堵情况。",
+    "expected_tools": [],
+    "expected_answer_type": "boundary",
+    "reference": "unsupported"
+  }
+]

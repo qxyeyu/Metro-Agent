@@ -1,0 +1,5 @@
+[
+  {"origin":"杭州东站","destination":"武林广场站","stops":["杭州东站","闸弄口站","打铁关站"],"transfers":0,"lines":["1号线"],"data_notice":"static demo data"},
+  {"origin":"杭州东站","destination":"凤起路站","stops":["杭州东站","闸弄口站","打铁关站","西湖文化广场站"],"transfers":0,"lines":["1号线"],"data_notice":"static demo data"},
+  {"origin":"杭州东站","destination":"龙翔桥站","stops":["杭州东站","闸弄口站","打铁关站","西湖文化广场站","武林广场站"],"transfers":0,"lines":["1号线"],"data_notice":"static demo data"}
+]
