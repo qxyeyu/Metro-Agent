@@ -33,5 +33,4 @@ Windows 下也可以双击 `start_project.bat`：它会在首次缺少索引时�
 
 每次新增、删除或修改 `data/raw/*.md` 后，运行 `rebuild_knowledge.bat`（或 `python scripts/ingest_knowledge.py`）重新切分、生成 embedding 并覆盖 Chroma 索引。只放入 Markdown 而不运行该步骤，`knowledge_search` 不会检索到新内容。
 
-更新官网快照（需要网络）可运行 `python scripts/fetch_official_knowledge.py`，它会保存官方文章、线网描述、261 条站点快照及其来源 metadata；完成后再运行 ingestion。
 
